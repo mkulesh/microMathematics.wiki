@@ -19,5 +19,10 @@ If you want to translate the app, there are two types of resources:
     * If you activate the "Developer options" in the main menu, you can export all these chapters including all images in the LaTeX format. The exported files for all languages are stored in the `doc` directory. To build the documentation, see [README.md](https://github.com/mkulesh/microMathematics/tree/master/doc/README.md) in this directory.
     * The PDF files built from LaTeX source are currently attached to the release tag
 
-* The array `<string-array name="activity_resources">` in the `app/src/main/res/values/strings.xml` file contains the links to both XML-files in the corresponding language as well as to PDF files for the corresponding release. 
+* The array `activity_resources` in the `app/src/main/res/values/strings.xml` file contains the links to both XML-files in the corresponding language as well as to PDF files for the corresponding release. 
 
+Therefore, there are two strategies to translate the app:
+
+* The simplest way is to only translate `app/src/main/res/values/strings.xml`, but leave `activity_resources` array in this file unchanged (that means the documentation still be in English). This partial translation is not too good, but can be useful in some situations 
+
+* Full translation. In this case, all XML-files placed in the `app/src/main/assets/doc_en` directory shall be translated first and placed into the new directory `app/src/main/assets/doc_<lacale>`. To do it, ether use an XML-editor or edit these files directly in the app using any tablet with hardware keyboard. After the documentation files are translated and formatted in the app, they can be exported into LaTeX format and PDF file can be created. After it, `app/src/main/res/values/strings.xml` can be translated, where `activity_resources` array will than contain links to the previously translated documentation files.
