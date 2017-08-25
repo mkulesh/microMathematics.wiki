@@ -26,3 +26,11 @@ Therefore, there are two strategies to translate the app:
 * The simplest way is to only translate `app/src/main/res/values/strings.xml`, but leave `activity_resources` array in this file unchanged (that means the documentation still be in English). This partial translation is not too good, but can be useful in some situations 
 
 * Full translation. In this case, all XML-files placed in the `app/src/main/assets/doc_en` directory shall be translated first and placed into the new directory `app/src/main/assets/doc_<lacale>`. To do it, ether use an XML-editor or edit these files directly in the app using any tablet with hardware keyboard. After the documentation files are translated and formatted in the app, they can be exported into LaTeX format and PDF file can be created. After it, `app/src/main/res/values/strings.xml` can be translated, where `activity_resources` array will than contain links to the previously translated documentation files.
+
+# Android Studio and Linux: 
+In order to be able to download SDK components, the system tmp directory shall not be used for SDK manager since it usually does not have enough capacity. We shall change the location of the temporary directory used by the Java Virtual Machine running Android Studio (and SDK manager). In Android Studio 2.0 or later, select Help -> Edit Custom VM Options. This will create a copy of the installation's vmoptions file in your own configuration directory and open it in the editor. Add the following line and restart:
+
+`-Djava.io.tmpdir=<directory>`
+
+where <directory> is an absolute path to a directory in a partition with enough space. If <directory> doesn't exist, it will be created the next time Android Studio is started.
+For more details, see [this](https://stackoverflow.com/questions/38057884/tmp-directory-in-linux-android-sdk)
