@@ -14,9 +14,8 @@ To activate developer mode, do following:
 If you want to translate the app, there are two types of resources to be translated:
 
 * The file `app/src/main/res/values/strings.xml` contains the elements of the user interface (in English). It also contains several arrays that shall be handled specially:
-     * Not translatable array `<string-array name="language_codes">` contains language codes (without region suffix) for all languages that are already presented in the microMathematics. Add you language to this array.
-     * Not translatable array `<string-array name="language_regions">`. If you translation is region-specific, put the code of your region here. If your locale is not region-specific, put an empty string to have the length of `language_codes` and `language_regions` arrays equal.
-     * Add the name (in English) of your language in the array `language_names`
+     * Not translatable array `<string-array name="pref_language_codes">` contains language codes (with region suffix) for all languages that are already presented in the microMathematics. Add you language/region to this array in the basic locale (`app/src/main/res/values/strings.xml`), do not copy this array into your locale-specific `strings.xml`.
+     * Add the name (in English) of your language in the array `pref_language_names`
      * The array `<string-array name="activity_resources">` and the parameter `activity_welcome` describe the application documentation, see below.
 
 * Application documentation consist of:
