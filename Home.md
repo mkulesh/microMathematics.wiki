@@ -1,14 +1,5 @@
-# How to activate developer mode
-Developer mode in the app allows to perform:
-* Automatic tests based on special scripts placed in `app/src/main/assets/ta` directory.
-* Export documentation from the application into LaTeX format.
-* Export screenshots based on examples placed in `app/src/main/assets/examples` directory. There are different sets of examples for portrait and landscape orientations.
-
-To activate developer mode, do following:
-* Select main menu "Open source licenses"
-* In the Dialog window, 10x tap on the header "The Apache Commons Mathematics Library" until the toast "Developer mode is activated" appears:
-* Restart the app
-* In the main menu, "Developer options" is now visible 
+# Developer mode
+microMathematics Plus has a developer mode used to access extended functions of the application. For more detail, see [this page](https://github.com/mkulesh/microMathematics/wiki/Developer-Mode)
  
 # How to creating/editing locales and translating documentation
 If you want to translate the app, there are two types of resources to be translated:
