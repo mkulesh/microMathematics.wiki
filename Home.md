@@ -1,26 +1,8 @@
-# Developer mode
+### Developer mode
 microMathematics Plus has a developer mode used to access extended functions of the application. For more detail, see [this page](https://github.com/mkulesh/microMathematics/wiki/Developer-Mode)
  
-# How to creating/editing locales and translating documentation
-If you want to translate the app, there are two types of resources to be translated:
-
-* The file `app/src/main/res/values/strings.xml` contains the elements of the user interface (in English). It also contains several arrays that shall be handled specially:
-     * Not translatable array `<string-array name="pref_language_codes">` contains language codes (with region suffix) for all languages that are already presented in the microMathematics. Add you language/region to this array in the basic locale (`app/src/main/res/values/strings.xml`), do not copy this array into your locale-specific `strings.xml`.
-     * Add the name (in English) of your language in the array `pref_language_names`
-     * The array `<string-array name="activity_resources">` and the parameter `activity_welcome` describe the application documentation, see below.
-
-* Application documentation consist of:
-    * XML-files placed in the `app/src/main/assets/doc_<locale>` directory. These files are worksheet files in the microMathematics format that contain detailed documentation. Each file represents a chapter of this documentation and can be opened from the application navigation drawer.
-    * If you activate the "Developer options" in the main menu, you can export all these chapters including all images in the LaTeX format. The exported files for all languages are stored in the `doc` directory. To build the documentation, see [README.md](https://github.com/mkulesh/microMathematics/tree/master/doc/README.md) in this directory.
-    * The PDF files built from LaTeX source are currently attached to the release tag
-
-* The array `activity_resources` and the parameter `activity_welcome` in the `app/src/main/res/values/strings.xml` file contain the links to both XML-files in the corresponding language as well as to PDF files for the corresponding release. 
-
-Therefore, there are two strategies to translate the app:
-
-* The simplest way is to only translate `app/src/main/res/values/strings.xml`, but leave `activity_resources` array and parameter `activity_welcome` in this file unchanged (that means the documentation and “Welcome” page still be in English). This partial translation is not too good, but can be useful in some situations 
-
-* Full translation. In this case, all XML-files placed in the `app/src/main/assets/doc_en` directory shall be translated first and placed into the new directory `app/src/main/assets/doc_<lacale>`. To do it, ether use an XML-editor or edit these files directly in the app using any tablet with hardware keyboard. After the documentation files are translated and formatted in the app, they can be exported into LaTeX format and PDF file can be created. After it, `app/src/main/res/values/strings.xml` can be translated, where `activity_resources` array will than contain links to the previously translated documentation files.
+### How to creating/editing locales and translating documentation
+If you want to contribute microMathematics by translating it to other language, please read [this page](https://github.com/mkulesh/microMathematics/wiki/Translating-to-Other-Languages) 
 
 # Development with Linux
 
