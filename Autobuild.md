@@ -1,4 +1,4 @@
-![Page logo](https://github.com/mkulesh/microMathematics/blob/master/autobuild/shema.svg)
+![Page logo](https://github.com/mkulesh/microMathematics/blob/master/images/attachments/autobuild_diagramm.svg)
 
 This repository contains a script that allows us to collect 'unstable' and unsigned APK file that is build automatically by [Travis CI](https://travis-ci.org/mkulesh/microMathematics) after each commit.
 
