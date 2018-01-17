@@ -54,3 +54,5 @@ git push origin-master
 
 See also [How to set up TravisCI for projects that push back to github](https://gist.github.com/willprice/e07efd73fb7f13f917ea).
 The free icons for the page logo are provided by [visualpharm.com](https://visualpharm.com/free-icons).
+
+See also [Travis CI: автоматическая загрузка собранных модулей на GitHub (In Russian)](https://habrahabr.ru/post/338126/)
