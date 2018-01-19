@@ -4,7 +4,7 @@ This page describe a part of this integration: how to open a microMathematics ca
 
 * First on all, download [SMath Studio](https://en.smath.info) and install it.
 
-* Using menu Tools -> Plugins, install a plugin named [μMath Files Plugin](https://en.smath.info/view/17b48bca-9378-492d-9fbf-dfe8db26d1fa/history)
+* Using menu Tools -> Plugins, install a plugin named [μMath Files Plugin](https://en.smath.info/view/microMathematicsFiles/summary)
 
 * On the Android device, save your calculation worksheet with extension "mmt" and download it to the desktop where SMath Studio is installed. 
 
@@ -20,3 +20,7 @@ The functionality that is fully supported and tested is collected in [this docum
 * Currently, SMath Studio only supports plots of functions with the standard argument "x". It means, argument names differ from "x" are currently not supported by SMath Studio. As s workaround, always use the variable "x" as an argument variable in each function plot. However, you can use arbitrary variable names for the function definition.
 
 * The plot line styles are not fully supported by SMath Studio
+
+* In SMath Studio, the array indices start with 1, but microMathematics Plus currently allows us to start arrays with 0 index.
+
+* Surface and contour plots for functions of two variables are supported by both microMathematics Plus and SMath Studio, but currently can not be imported
