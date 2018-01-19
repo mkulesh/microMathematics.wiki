@@ -15,7 +15,7 @@ This page describe a part of this integration: how to open a microMathematics ca
 ### Limitations
 
 A part of mathematical content of microMathematics is currently not fully supported by this plug-in.
-The tested functionality that is fully supported and collected it in [this document](http://htmlpreview.github.io/?https://github.com/mkulesh/microMathematics/blob/master/doc/html/functions_overview.html). All expression not listed in this document may work, but also may yet not work.
+The functionality that is fully supported and tested is collected in [this document](http://htmlpreview.github.io/?https://github.com/mkulesh/microMathematics/blob/master/doc/html/functions_overview.html). All expression not listed in this document may work, but also may yet not work.
 
 * Currently, SMath Studio only supports plots of functions with the standard argument "x". It means, argument names differ from "x" are currently not supported by SMath Studio. As s workaround, always use the variable "x" as an argument variable in each function plot. However, you can use arbitrary variable names for the function definition.
 
